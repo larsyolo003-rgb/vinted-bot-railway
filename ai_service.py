@@ -44,9 +44,10 @@ class AIService:
                         "role": "user",
                         "content": [
                             {
-                                "type": "text", 
+                                "type": "text",
                                 "text": (
                                     "Analizza questa immagine di un prodotto per essere venduto su Vinted Italia.\n"
+                                    "IMPORTANTE: Se nella foto compaiono persone o volti, IGNORALI COMPLETAMENTE. Non identificare né descrivere in alcun modo le persone. Concentrati esclusivamente sull'indumento o sull'articolo in vendita.\n\n"
                                     "Identifica:\n"
                                     "- Brand (marca)\n"
                                     "- Modello esatto o tipo di articolo (es. Felpa con cappuccio, Sneakers Air Force 1, ecc.)\n"
